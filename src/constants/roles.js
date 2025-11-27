@@ -1,0 +1,7 @@
+const ROLES = {
+  CIUDADANO: 'CIUDADANO',
+  ADMIN: 'ADMIN',
+  RESPONSABLE: 'RESPONSABLE'
+};
+
+module.exports = ROLES;

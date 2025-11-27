@@ -1,0 +1,110 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin Municipal",
+      "email": "admin@municipio.gob",
+      "passwordHash": "$2a$10$wZEXrdBA5LBoKs2inzXkmu7BCU5VD8dPC.ISl/K9YanzqeVaDoZ2i",
+      "role": "ADMIN"
+    },
+    {
+      "id": 2,
+      "name": "Responsable Mantenimiento",
+      "email": "responsable@municipio.gob",
+      "passwordHash": "$2a$10$Nkfs/WSydau6Z8w2snb4..V2igQL6BX/vwUAXAKQ3hqqfHTkqBJRe",
+      "role": "RESPONSABLE"
+    },
+    {
+      "id": 3,
+      "name": "Javier Carrera",
+      "email": "alex@gmail.com",
+      "passwordHash": "$2a$10$JoSDeZiGjqvDdaXAw9kSDOagozmgdRo09OoqJK1G3Mq2hNZwaAdsO",
+      "role": "CIUDADANO"
+    }
+  ],
+  "spaces": [
+    {
+      "id": 1,
+      "name": "Cancha futbol",
+      "type": "Deportiva",
+      "location": "San Blas",
+      "capacity": 15,
+      "isActive": true
+    },
+    {
+      "id": 2,
+      "name": "Salon de eventos",
+      "type": "Eventos sociales",
+      "location": "Vargas Machuca & Presidente Cordoba",
+      "capacity": 100,
+      "isActive": true
+    },
+    {
+      "id": 3,
+      "name": "Auditorio",
+      "type": "Sala de eventos de presentaciones",
+      "location": "Manuel Vega & Presidente Cordoba",
+      "capacity": 20,
+      "isActive": true
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "spaceId": 1,
+      "userId": 3,
+      "date": "2025-11-29",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "attendees": 10,
+      "description": "Partido de futbol ",
+      "status": "APROBADA",
+      "responsibleId": null
+    },
+    {
+      "id": 2,
+      "spaceId": 2,
+      "userId": 3,
+      "date": "2025-12-25",
+      "startTime": "20:00",
+      "endTime": "02:00",
+      "attendees": 80,
+      "description": "Reunion familiar",
+      "status": "APROBADA",
+      "responsibleId": null
+    },
+    {
+      "id": 3,
+      "spaceId": 3,
+      "userId": 3,
+      "date": "2025-12-06",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "attendees": 50,
+      "description": "Presentacion de orquesta",
+      "status": "RECHAZADA",
+      "responsibleId": null,
+      "motivoRechazo": "No disponible"
+    }
+  ],
+  "incidents": [
+    {
+      "id": 1,
+      "spaceId": 1,
+      "userId": 3,
+      "description": "Mal estado de la cancha",
+      "isUrgent": false,
+      "status": "FINALIZADO",
+      "responsibleId": 2
+    },
+    {
+      "id": 2,
+      "spaceId": 2,
+      "userId": 3,
+      "description": "Baños rotos",
+      "isUrgent": true,
+      "status": "FINALIZADO",
+      "responsibleId": 2
+    }
+  ]
+}
